@@ -1,0 +1,57 @@
+## Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+publish/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## IDE
+.vs/
+.idea/
+*.swp
+*~
+
+## OS
+.DS_Store
+Thumbs.db
+
+## ASP.NET Core
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+## Local database (use migrations to create)
+Data/*.db
+Data/*.db-shm
+Data/*.db-wal
+
+## Publish profiles (may contain FTP/host details)
+Properties/PublishProfiles/
+
+## Secrets and personal notes
+account_stuff.txt
+gmail_interation.txt
+*_secrets.txt
+
+## Test / coverage
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+coverage/
+*.coverage
+*.coveragexml
+
+## NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Rider
+*.sln.iml
